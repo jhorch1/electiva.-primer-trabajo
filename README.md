@@ -2,7 +2,7 @@
 
 Proyecto de ejemplo: una API para guardar snippets de código de forma privada.
 
-## Cómo levantar el proyecto (explicación humana)
+## Cómo levantar el proyecto 
 
 1. **Instalar Node y MongoDB.**
    - Node.js se descarga desde nodejs.org.
